@@ -1,5 +1,9 @@
 # PyXero
 
+**2026-12-21: PyXero is no longer being actively maintained** If you require a Python API for Xero, we recommend using the [official Xero OAuth 2.0 Python SDK](https://github.com/XeroAPI/xero-python), available on PyPI as [`xero-python`](https://pypi.org/project/xero-python/).
+
+---
+
 [![Python Versions](https://img.shields.io/pypi/pyversions/pyxero.svg)](https://pypi.python.org/pypi/pyxero) [![PyPI Version](https://img.shields.io/pypi/v/pyxero.svg)](https://pypi.python.org/pypi/pyxero) [![Maturity](https://img.shields.io/pypi/status/pyxero.svg)](https://pypi.python.org/pypi/pyxero) [![BSD License](https://img.shields.io/pypi/l/pyxero.svg)](https://github.com/freakboy3742/pyxero/blob/master/LICENSE) [![Build Status](https://github.com/freakboy3742/pyxero/workflows/CI/badge.svg?branch=main)](https://github.com/freakboy3742/pyxero/actions)
 
 PyXero is a Python API for accessing the REST API provided by the [Xero](https://developer.xero.com) accounting tool. It allows access to both Public, Private and Partner applications.
