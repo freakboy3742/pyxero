@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+**2026-12-21: PyXero is no longer being actively maintained** If you require a Python API for Xero, we recommend using the [official Xero OAuth 2.0 Python SDK](https://github.com/XeroAPI/xero-python), available on PyPI as [`xero-python`](https://pypi.org/project/xero-python/).
+
+## 0.9.6 (2026-12-21)
 
 - #451 - `FilesManager.upload_file(path=...)` now closes the file it opens once the upload finishes, including when the request raises. Streams passed with `file=` are left open for the caller to close.
 - #107 - Add `Manager.subresource()` for collections nested under an object, such as adding contacts to a contact group and removing one contact from it
